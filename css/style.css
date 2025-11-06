@@ -198,6 +198,13 @@ h1 {
   width: 100%;
   background-color: var(--clr-primary-400);
   border-radius: 25px;
+  cursor: pointer;  
+  transition: all .2s ease;
+}
+
+.btn:hover {
+  background-color: var(--clr-neutral-100);
+  color: var(--clr-neutral-700);
 }
 
 .thank img{

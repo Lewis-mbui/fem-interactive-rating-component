@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <main class="container">
+    <main class="container js-container">
       <form action="" class="rate">
         <div class="icon-container">
           <img class="rate__image" src="/assets/images/icon-star.svg" alt="" />
@@ -20,17 +20,19 @@
           </p>
         </div>
         <div class="ratings-container">
-          <div class="rating">1</div>
-          <div class="rating">2</div>
-          <div class="rating">3</div>
-          <div class="rating">4</div>
-          <div class="rating">5</div>
+          <div class="rating js-rating">1</div>
+          <div class="rating js-rating">2</div>
+          <div class="rating js-rating">3</div>
+          <div class="rating js-rating">4</div>
+          <div class="rating js-rating">5</div>
         </div>
-        <button type="button" class="btn">Submit</button>
+        <button class="js-submit-button btn" type="button" class="btn">
+          Submit
+        </button>
       </form>
       <form action="" class="thank">
         <img src="/assets/images/illustration-thank-you.svg" alt="" />
-        <p class="selected-rating">You selected 4 out of 5</p>
+        <p class="selected-rating"></p>
         <h1 class="thank__title">Thank you!</h1>
         <p class="thank__text">
           We appreciate you taking the time to give a rating. If you ever need
@@ -38,5 +40,7 @@
         </p>
       </form>
     </main>
+
+    <script src="/scripts/index.js"></script>
   </body>
 </html>
