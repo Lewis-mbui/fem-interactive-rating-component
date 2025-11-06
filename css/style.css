@@ -16,6 +16,17 @@
   src: url('/assets/fonts/overpass-v19-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
 }
 
+/* CUSTOM PROPERTIES */
+:root {
+  --clr-primary-400: hsl(25, 97%, 53%);
+
+  --clr-neutral-100: hsl(0, 100%, 100%);
+  --clr-neutral-300: hsl(217, 12%, 63%);
+  --clr-neutral-500: hsl(213, 19%, 18%);
+  --clr-neutral-700: hsl(216, 12%, 8%);
+}
+
+
 /* RESET STYLES */
 /* RESET STYLES */
 /* Box sizing rules */
