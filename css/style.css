@@ -131,6 +131,19 @@ h1 {
   display: none;
 }
 
+.container.submitted .rate {
+  display: none;
+}
+
+.container.submitted .thank {
+  display: initial;
+}
+
+.container.submitted {
+  text-align: center;
+  padding-top: 3rem;
+}
+
 .rate {
   /* outline: 1px solid green; */
   display: grid;
@@ -185,4 +198,22 @@ h1 {
   width: 100%;
   background-color: var(--clr-primary-400);
   border-radius: 25px;
+}
+
+.thank img{
+  margin-inline: auto;
+  margin-bottom: 1.4rem;
+}
+
+.selected-rating {
+  background-color: var(--clr-neutral-400);
+  display: inline-flex;
+  color: var(--clr-primary-400);
+  padding: .3rem 1rem;
+  border-radius: 1rem;
+  margin-bottom: 2.7rem;
+}
+
+.thank__text {
+  color: var(--clr-neutral-300);
 }
