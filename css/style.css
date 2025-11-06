@@ -108,7 +108,7 @@ body {
   min-height: 100vh;
   justify-content: center;
   align-items: start;
-  padding-top: 20vh;
+  padding-top: 10vh;
 }
 
 h1 {
@@ -134,7 +134,7 @@ h1 {
 .rate {
   /* outline: 1px solid green; */
   display: grid;
-  gap: 2rem;
+  gap: 1.5rem;
 }
 
 .rate .icon-container,
