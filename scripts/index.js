@@ -1,7 +1,6 @@
 let selected = false;
 const container = document.querySelector('.js-container');
 const submitBtn = document.querySelector('.js-submit-button');
-const ratingValue = document.querySelector('.js-rating-value');
 const selectedRating = document.querySelector('.selected-rating');
 
 document.querySelectorAll('.js-rating')
